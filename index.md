@@ -20,36 +20,36 @@ My broader interests include learning theory, formal verification, and the envir
 
 ### International publications
 
-* **Davide Ferre'**, Frédéric Giroire, Frederik Mallmann-Trenn, Emanuele Natale. Structured vs. Unstructured Pruning: An Exponential Gap. *International Conference on Learning Representations (ICLR 2027)*. Accepted.
+* Davide Ferre', Frédéric Giroire, Frederik Mallmann-Trenn, Emanuele Natale. Structured vs. Unstructured Pruning: An Exponential Gap. In *International Conference on Learning Representations (ICLR 2027)*. Accepted.
 
-* Emanuele Natale, **Davide Ferre'**, Giordano Giambartolomei, Frédéric Giroire, Frederik Mallmann-Trenn. On the Sparsity of the Strong Lottery Ticket Hypothesis. In *38th Annual Conference on Neural Information Processing Systems (NeurIPS 2024)*. [ArXiv](https://arxiv.org/pdf/2410.14754)
+* Emanuele Natale, Davide Ferre', Giordano Giambartolomei, Frédéric Giroire, Frederik Mallmann-Trenn. On the Sparsity of the Strong Lottery Ticket Hypothesis. In *38th Annual Conference on Neural Information Processing Systems (NeurIPS 2024)*. [ArXiv](https://arxiv.org/pdf/2410.14754)
 
-* Tiago da Silva Barros, **Davide Ferre'**, Frédéric Giroire, Ramon Aparicio-Pardo, Stéphane Pérennes. Scheduling Machine Learning Compressible Inference Tasks with Limited Energy Budget. In *53rd International Conference on Parallel Processing (ICPP 2024)*. [ACM](https://dl.acm.org/doi/pdf/10.1145/3673038.3673106)
+* Tiago da Silva Barros, Davide Ferre', Frédéric Giroire, Ramon Aparicio-Pardo, Stéphane Pérennes. Scheduling Machine Learning Compressible Inference Tasks with Limited Energy Budget. In *53rd International Conference on Parallel Processing (ICPP 2024)*. [ACM](https://dl.acm.org/doi/pdf/10.1145/3673038.3673106)
 
-* Cinzia Di Giusto, **Davide Ferre'**, Étienne Lozes, Nicolas Nisse. Weakly Synchronous Systems with Three Machines Are Turing Powerful. In *17th International Conference on Reachability Problems (RP 2023)*. [ArXiv](https://arxiv.org/pdf/2308.10578)
+* Cinzia Di Giusto, Davide Ferre', Étienne Lozes, Nicolas Nisse. Weakly Synchronous Systems with Three Machines Are Turing Powerful. In *17th International Conference on Reachability Problems (RP 2023)*. [ArXiv](https://arxiv.org/pdf/2308.10578)
 
-* Cinzia Di Giusto, **Davide Ferre'**, Laetitia Laversa, Étienne Lozes. A Partial Order View of Message-Passing Communication Models. In *50th ACM SIGPLAN Symposium on Principles of Programming Languages (POPL 2023)*. [ACM](https://dl.acm.org/doi/pdf/10.1145/3571248)
+* Cinzia Di Giusto, Davide Ferre', Laetitia Laversa, Étienne Lozes. A Partial Order View of Message-Passing Communication Models. In *50th ACM SIGPLAN Symposium on Principles of Programming Languages (POPL 2023)*. [ACM](https://dl.acm.org/doi/pdf/10.1145/3571248)
 
 ### National publications
 
-* Cinzia Di Giusto, **Davide Ferre'**, Étienne Lozes, Nicolas Nisse. Les systèmes faiblement synchrones avec trois machines sont Turing-complets. In *26èmes Rencontres Francophones sur les Aspects Algorithmiques des Télécommunications (AlgoTel 2024)*. [HAL](https://hal.science/hal-04551070/file/RPalgotel.pdf)
+* Cinzia Di Giusto, Davide Ferre', Étienne Lozes, Nicolas Nisse. Les systèmes faiblement synchrones avec trois machines sont Turing-complets. In *26èmes Rencontres Francophones sur les Aspects Algorithmiques des Télécommunications (AlgoTel 2024)*. [HAL](https://hal.science/hal-04551070/file/RPalgotel.pdf)
 
 ## Submitted Manuscripts
 
-* **Davide Ferre'**, Tiago da Silva Barros, Frédéric Giroire, Stéphane Pérennes. Communication-Aware Scheduling of Compressible ML Tasks across the Edge-Cloud Continuum. *Manuscript under submission, 2026*.
+* Davide Ferre', Tiago da Silva Barros, Frédéric Giroire, Stéphane Pérennes. Communication-Aware Scheduling of Compressible ML Tasks across the Edge-Cloud Continuum. *Manuscript under submission, 2026*.
 
-* Kyrylo Tymchenko, **Davide Ferre'**, Francesco Diana, Sara Alouf, Frédéric Giroire. When Should the Small Model Forecast? Usage-Aware Training for Time-Series Cascades. *Manuscript under submission, 2026*.
+* Kyrylo Tymchenko, Davide Ferre', Francesco Diana, Sara Alouf, Frédéric Giroire. When Should the Small Model Forecast? Usage-Aware Training for Time-Series Cascades. *Manuscript under submission, 2026*.
 
 ## Talks and Poster Presentations
 
-* **Structured vs. Unstructured Pruning: An Exponential Gap.** Talk, *COATI Seminar*, Inria Sophia Antipolis, 17 March 2026.
+* Structured vs. Unstructured Pruning: An Exponential Gap. Talk at *COATI Seminar*, Inria Sophia Antipolis, 17 March 2026.
 
-* **Constructions in mathematics with a little help from AI.** Talk, *3IA PhD/Postdoc Seminar #49*, Inria Sophia Antipolis, 7 November 2025.
+* Constructions in mathematics with a little help from AI. Talk at *3IA PhD/Postdoc Seminar #49*, Inria Sophia Antipolis, 7 November 2025.
 
-* **Improving the Performance of GNNs Using Sparse Linear Algebra.** Poster, *JuliaCon Local Paris*, 2 October 2025.
+* Improving the Performance of GNNs Using Sparse Linear Algebra. Poster at *JuliaCon Local Paris*, 2 October 2025.
 
-* **Constructions in mathematics with a little help from AI.** Talk, *COATI Seminar*, Inria Sophia Antipolis, 18 March 2025.
+* Constructions in mathematics with a little help from AI. Talk at *COATI Seminar*, Inria Sophia Antipolis, 18 March 2025.
 
-* **On the Sparsity of the Strong Lottery Ticket Hypothesis.** Poster, *NeurIPS 2024*, Vancouver, December 2024.
+* On the Sparsity of the Strong Lottery Ticket Hypothesis. Poster at *NeurIPS 2024*, Vancouver, December 2024.
 
-* **Reachability and treewidth in weakly synchronous systems.** Talk, *COATI Seminar*, Inria Sophia Antipolis, 12 March 2024.
+* Reachability and treewidth in weakly synchronous systems. Talk at *COATI Seminar*, Inria Sophia Antipolis, 12 March 2024.
